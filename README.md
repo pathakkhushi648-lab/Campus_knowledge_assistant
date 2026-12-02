@@ -476,3 +476,6 @@ It also creates a foundation for developing more advanced AI-powered educational
 **Project Name:** Campus Knowledge Assistant  
 **Project Type:** Generative AI / Retrieval-Augmented Generation (RAG)  
 Name : Swarna Pathak 
+
+The screenshot below shows the successfully running Campus Knowledge Assistant application.
+(https://drive.google.com/file/d/1SVJaQwb0HiNjHdome7CmiVEzUiG1nyjo/view?usp=sharing)
