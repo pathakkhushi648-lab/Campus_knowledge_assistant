@@ -1,4 +1,3 @@
-# Campus_knowledge_assistant
 
 # Campus Knowledge Assistant
 
